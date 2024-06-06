@@ -43,16 +43,16 @@ The communications of the Advancing Accessibility Resources Community Group are 
 * Other types as needed
 
 ## Participation
-To join the [official name] Community Group, individuals must create a [W3C account](https://www.w3.org/accounts/request). Please note, however, that [W3C Membership](https://www.w3.org/community/about/faq/#is-w3c-membership-required-to-participate-in-a-community-or-business-group) is not required to join a Community Group.
+To join the Advancing Accessibility Resources Community Group, individuals must create a [W3C account](https://www.w3.org/accounts/request). Please note, however, that [W3C Membership](https://www.w3.org/community/about/faq/#is-w3c-membership-required-to-participate-in-a-community-or-business-group) is not required to join a Community Group.
 
 Participants are expected to actively contribute to the work of the community group, including:
-* Attend group meetings, generally [bi-weekly], to share and report ongoing work efforts of the members and workstreams;
+* Attend group meetings, generally bi-weekly, to share and report ongoing work efforts of the members and workstreams;
 * Engage in and complete agreed upon work in between meetings to move projects forward;
 * Remain current on the working group mailing list and respond in a timely manner to postings;
 
-If you are interested in learning more about the [official name] Community Group or have any questions regarding its work, contact the community group Chairs.
+If you are interested in learning more about the Advancing Accessibility Resources Community Group or have any questions regarding its work, contact the community group Chairs.
 
-Current participants in the [[official name] Community Group](link TBD)
+[Current participants in the Advancing Accessibility Resources Community Group](https://www.w3.org/community/adva11yresources/participants)
 
 ## Facilitation
 Based on input from the Community Group, the Chairs set the meeting agenda, lead meetings, determine consensus, and are the primary guides to the Community Group.
