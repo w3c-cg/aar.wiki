@@ -37,9 +37,9 @@ Explicitly out of scope for the CG is:
 ## Communication (proposed)
 The communications of the Advancing Accessibility Resources Community Group are publicly visible. Communication mechanisms include:
 * [Community Group homepage](https://www.w3.org/community/adva11yresources/)
-* [Publicly archived mailing list](https://lists.w3.org/Archives/Public/public-adva11yresources/);
-* Public [GitHub](https://github.com/w3c-cg/aar) and [Wiki](https://github.com/w3c-cg/aar/wiki) spaces;
-* Public minutes (on the wiki and email list);
+* [Publicly archived mailing list](https://lists.w3.org/Archives/Public/public-adva11yresources/)
+* Public [GitHub](https://github.com/w3c-cg/aar) and [Wiki](https://github.com/w3c-cg/aar/wiki) spaces
+* Public minutes (on the wiki and email list)
 * Other types as needed
 
 ## Participation
