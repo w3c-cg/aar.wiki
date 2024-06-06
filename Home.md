@@ -1,1 +1,1 @@
-Welcome to the aar wiki!
+Welcome to the Advancing Accessibility Resources Community Group wiki!
