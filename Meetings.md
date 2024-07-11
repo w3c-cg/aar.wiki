@@ -8,6 +8,7 @@
     * edit as necessary
   * publish 
 * Review CG name
+* Discuss ideal meeting time
 * Solicit help
   * design
   * dev
