@@ -41,7 +41,7 @@ Explicitly out of scope for the CG is:
   * Once the resource is deemed ready for publication:
     * The wider group will review
     * Work stream will edit as necessary
-  * Publish 
+  * Publish on [GitHub Pages](https://w3c-cg.github.io/aar/)
 
 ## Communication (proposed)
 The communications of the Advancing Accessibility Resources Community Group are publicly visible. Communication mechanisms include:
