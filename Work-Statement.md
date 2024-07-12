@@ -34,6 +34,15 @@ Explicitly out of scope for the CG is:
   * The work streams are determined by community group participants, based on interest to create new accessibility resources (generally one work stream per resource being developed)
 * The community group maintains its own social media presence to highlight its work and any related WAI resources
 
+### Proposed workflow
+  * Individuals/small groups propose resource to wider group
+  * Gather participants to help in creating resource (if needed) and create a work stream
+  * Resources will be managed in GitHub to allow for easy participation
+  * Once the resource is deemed ready for publication:
+    * The wider group will review
+    * Work stream will edit as necessary
+  * Publish 
+
 ## Communication (proposed)
 The communications of the Advancing Accessibility Resources Community Group are publicly visible. Communication mechanisms include:
 * [Community Group homepage](https://www.w3.org/community/adva11yresources/)
