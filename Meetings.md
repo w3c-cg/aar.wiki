@@ -9,6 +9,7 @@
   * publish 
 * Review CG name
 * Discuss ideal meeting time
+  * How do we include everyone considering a large disparity in time zones?
 * Solicit help
   * design
   * dev
