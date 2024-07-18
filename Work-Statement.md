@@ -40,7 +40,7 @@ Explicitly out of scope for the CG is:
   * Resources will be managed in GitHub to allow for easy participation
   * Regular check-ins with wider group
   * Once the resource is deemed ready for publication:
-    * The wider group will review
+    * The wider group will do final review
     * Work stream will edit as necessary
   * Publish on [GitHub Pages](https://w3c-cg.github.io/aar/)
 
