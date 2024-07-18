@@ -8,3 +8,4 @@
 * Solicit help
   * Site design
   * Site development
+* Begin to submit ideas for resources
