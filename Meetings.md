@@ -1,6 +1,3 @@
-## 2024‐26‐07 Meeting Agenda
-blah
-
 ## 2024‐19‐07 Meeting Agenda
 * Introductions
 * [Work statement](https://github.com/w3c-cg/aar/wiki/Work-Statement)
