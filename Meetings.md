@@ -1,8 +1,3 @@
-## 2024‐26‐07 Meeting
-### Agenda
-
-### Minutes
-
 ## 2024‐19‐07 Meeting
 ### Agenda
 * Introductions
