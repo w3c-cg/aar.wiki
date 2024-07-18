@@ -38,6 +38,7 @@ Explicitly out of scope for the CG is:
   * Individuals/small groups propose resource to wider group
   * Gather participants to help in creating resource (if needed) and create a work stream
   * Resources will be managed in GitHub to allow for easy participation
+  * Regular check-ins with wider group
   * Once the resource is deemed ready for publication:
     * The wider group will review
     * Work stream will edit as necessary
