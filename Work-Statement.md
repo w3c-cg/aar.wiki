@@ -34,7 +34,7 @@ Explicitly out of scope for the CG is:
   * The work streams are determined by community group participants, based on interest to create new accessibility resources (generally one work stream per resource being developed)
 * The community group maintains its own social media presence to highlight its work and any related WAI resources
 
-### Proposed workflow
+### Workflow
   * Individuals/small groups propose resource to wider group
   * Gather participants to help in creating resource (if needed) and create a work stream
   * Resources will be managed in GitHub to allow for easy participation
