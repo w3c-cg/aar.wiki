@@ -1,4 +1,5 @@
-## 2024‐19‐07 Meeting Agenda
+## 2024‐19‐07 Meeting
+### Agenda
 * Introductions
 * [Work statement](https://github.com/w3c-cg/aar/wiki/Work-Statement)
   * [Proposed workflow](https://github.com/w3c-cg/aar/wiki/Work-Statement#proposed-workflow)
@@ -9,3 +10,4 @@
   * Site design
   * Site development
 * Begin to submit ideas for resources
+### Minutes
