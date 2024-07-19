@@ -3,7 +3,7 @@
 * Introductions
 * [Work statement](https://github.com/w3c-cg/aar/wiki/Work-Statement)
   * [Proposed workflow](https://github.com/w3c-cg/aar/wiki/Work-Statement#proposed-workflow)
-* Discuss ideal meeting time
+* Discuss the ideal meeting time
   * How do we include everyone considering a large disparity in time zones?
 * [Review Community Group Name](https://github.com/w3c-cg/aar/issues/3)
 * Solicit help
@@ -11,3 +11,60 @@
   * Site development
 * Begin to submit ideas for resources
 ### Minutes
+Participants: Judith Hellerstein, Mike Gifford, Sharron Rush, Shawn Henry, Sylvie Duchateau, Andrew Arch, Chris O'Brien, Frankie Wolf, Jade Matos-Carew, Brian Elton, Kris Anne Kinney, Dr M. Shabbir, 
+Scribe: Kris Anne Kinney
+### Topic: Introductions
+Brian reviewed the Agenda
+### Topic: Work Statement
+Brian: Reviewing the Work statement listed in the Agenda
+Sharron: Question, the process you spoke about, the approval process, will there be no approval process?  
+Brian:  so people can write their own resources and they will be part of our own website, not WAI. 
+Sharron: Ok, so if that is the case, how do we enforce credibility or quality?  
+Brian: Let me explain the workflow part and then we'll address that question.  
+... Someone can head a resource with a small team if needed.  
+... Keep checking in with the larger group. 
+... Publication will happen only on internal Github pages, not published on WAI.  
+... We can discuss it as a group, and make sure it's credible and correct.  
+... we want people to put their names against the resources.  What will you take credit for?  
+Sharron: I don't want to cause confusion if we don't have consistency.  If it's written and published by the W3C people expect this to be a good resource.  
+Brian: We still as a group will vet the resources and if there is something strongly opinionated we can give another side.  We can work to weed out things that will be confusing or one-sided.  Trying to find a balance between letting people create resources they want but making them valuable for a wide range of people.  
+Jade: I agree that there needs to be a process in place of standard setting.  If we want to set ourselves apart we need to have a process in place.  It can be collective credibility.  
+Brian: If the whole part of a working group is consensus building and when it's in place, resources sometimes don't get made.  They don't have to reach a consensus to create a resource.  We do want resources that are well-reviewed and it's a good resource and not just a collection of individual contributors.  
+... everything is up for review and feedback and adjustment.  
+... if a workflow we can adjust that too.  
+... We have many ways to keep in touch.
+... We do want participants to be active participants.  Keep up on the group itself, and be part of at least one work stream.  
+... ALL of this is up for change and editing.  
+
+### Topic: Meeting Time
+Brian: We don't have to discuss this now, we can do it in Github.  We want meetings to be efficient and do things offline.  
+...hoping for biweekly meetings.  changing times/days to help match up times for others.  
+... once a month you should be able to join because it fits your timezone. 
+... basing it off ET but we are flexible.  
+... any major disagreements with this? 
+Judith: Maybe we should use UTC time so it adjusts automatically for people.  
+Brian: I will pick days/nights and set up calendar items.  If there is a lot of times people can't join, we can adjust.  
+
+### Topic: Community Group Name
+Brian: https://github.com/w3c-cg/aar/issues/3
+... Please put name ideas in that github issue.  
+
+### Topic: Help!
+Brian: If you know of any designers who can help us with web page structure or a logo, please let us know.  It can be a simple site for now, but we would like it to visually appealing.  Its based off of Github, so it can be consistently managed for edits and PRs. 
+Mike: There was a slack discussion about how github is setup and where they are moving to. 
+Brian: We don't need a huge integration just yet.  
+
+### Topic: Final Thoughts
+Brian: There is still an avenue to publish on the WAI website.  We just need to engage with Shawn the whole way through.   
+Shawn: We have a new content specialist joining in August.  
+Brian: With the Content editor we can have less formality on publications.  
+Kris Anne: I am hopeful we can still participate with WAI to help with input on updates and fixes for the current WAI resources.  
+Shawn: I do hope that once we come up with her priority list we can do that.  
+Brian: If you have a resource you want to champion and push forward, submit an idea on Git Hub. 
+https://github.com/w3c-cg/aar/issues
+
+### ZOOM Chat:
+
+ 
+
+
