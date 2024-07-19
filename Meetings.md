@@ -64,7 +64,33 @@ Brian: If you have a resource you want to champion and push forward, submit an i
 https://github.com/w3c-cg/aar/issues
 
 ### ZOOM Chat:
+_Note: We were unable to save the chat in its entirety. What follows are the key comments_
 
+Andrew: Workflow states: The wider group will do final review. Is more needed?
+
+Mike: We do so need better procurement guidance
+
+Chris: I was thinking the same.
+
+Andrew: Hear Hear to procurement
+
+_Note: Procurement links were pasted into the chat. These have been captured in [issue #4](https://github.com/w3c-cg/aar/issues)_
+
+Jade: A lot of the resources don't address the reality of being stuck in a procurement process with loads of pushy finance people and project deadlines and suppliers who don't know anything!
+
+Mike: _(referring to communication methods)_ There is W3C Slack too.
+
+Mike: On procurement, there is also https://acreditor.section508.gov which is a lot differeent from the great ACR work for WCHA-EM. I was on the team developing OpenACR so a bit biased. But there is a lot of confusion around Accessibility Reporting formats.
+
+Mike: _(referring to multiple meeting times)_ That sounds like a good approach. UTC avoids annoying daylight savings issues too. ET is a better home _(than EST or EDT)_
+
+Mike: _(referring to meeting time)_ It can always be moved later if we find folks can't come. Monday & Friday are always bad.
+
+Jade: Maybe a mix of Tuesdays and Wednesdays?
+
+Frankie: How do we get on the W3C Slack? Seems I don't have it.
+
+Mike: I can invite you (as can anyone who is part of the Slack I think). _(emails exchanged in chat. redacted here for privacy)_
  
 
 
