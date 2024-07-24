@@ -2,6 +2,7 @@
 ### Agenda
 * Review of previous meeting
   * Questions about work statement, etc.
+* Meeting invitations
 * GitHub walk-through
 
 ## 2024‐19‐07 Meeting
