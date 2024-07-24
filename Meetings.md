@@ -1,5 +1,7 @@
 ## 2024‐30‐07 Meeting
 ### Agenda
+* Review of previous meeting
+  * Questions about work statement, etc.
 * GitHub walk-through
 
 ## 2024‐19‐07 Meeting
