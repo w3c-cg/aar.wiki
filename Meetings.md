@@ -1,3 +1,7 @@
+## 2024‐30‐07 Meeting
+### Agenda
+* GitHub walk-through
+
 ## 2024‐19‐07 Meeting
 ### Agenda
 * Introductions
