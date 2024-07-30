@@ -4,6 +4,8 @@
   * Questions about work statement, etc.
 * Meeting invitations
 * GitHub walk-through
+### Minutes
+https://www.w3.org/2024/07/30-adva11yresources-minutes.html
 
 ## 2024‐19‐07 Meeting
 ### Agenda
