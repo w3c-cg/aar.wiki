@@ -1,3 +1,12 @@
+## 2024‐28‐08 Meeting
+### Agenda
+* Review of topic ideas
+* Brainstorm of new ideas
+
+## 2024‐14‐08 Meeting
+
+Cancelled
+
 ## 2024‐30‐07 Meeting
 ### Agenda
 * Review of previous meeting
