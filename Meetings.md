@@ -1,4 +1,4 @@
-## 2024‐28‐08 Meeting
+## 2024‐27‐08 Meeting
 ### Agenda
 * Review of topic ideas
 * Brainstorm of new ideas
