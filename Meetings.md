@@ -14,6 +14,8 @@ Attendees: Chris, Judith, Kris Anne, Brian
   * Show what a mature model for procurement is but then start with small iterative steps.
 * Brian to take lead on Teaching a11y to young coders
   * Will be pushing forward in first week of Sept.
+* Kris Anne will lead or co-lead on the Wayfinding resource
+  * will coordinate with Shawn
 
 ## 2024‐14‐08 Meeting
 
