@@ -1,0 +1,28 @@
+These are the resources that are currently being developed by the Advancing Accessibility Resources Community Group.
+
+## Accessible Procurement
+### Scope
+Creating a single source of truth for accessible procurement by consolidating existing curated articles and resources while providing new content to fill gaps and help procurement professionals include accessibility in their processes.
+https://github.com/w3c-cg/aar/issues/4
+### Editor(s)
+Chris O'Brien
+### Contributors
+TBD
+
+## Teaching Accessibility to Young Coders
+### Scope
+Building a resource to look at how to incorporate accessibility into the first instances that students learn about coding, often in middle school.
+https://github.com/w3c-cg/aar/issues/5
+### Editor(s)
+Brian Elton
+### Contributors
+TBD
+
+## Wayfinding for the WAI website
+### Scope
+Creating a resource that helps people navigate the WAI website.
+https://github.com/w3c-cg/aar/issues/6
+### Editor(s)
+Kris Anne Kinney
+### Contributors
+TBD
