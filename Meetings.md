@@ -13,7 +13,7 @@ Attendees: Chris, Judith, Kris Anne, Brian
   * make it as easy as possible
   * Show what a mature model for procurement is but then start with small iterative steps.
 * Brian to take lead on Teaching a11y to young coders
- * Will be pushing forward in first week of Sept.
+  * Will be pushing forward in first week of Sept.
 
 ## 2024‐14‐08 Meeting
 
