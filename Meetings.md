@@ -16,6 +16,7 @@ Attendees: Chris, Judith, Kris Anne, Brian
   * Will be pushing forward in first week of Sept.
 * Kris Anne will lead or co-lead on the Wayfinding resource
   * will coordinate with Shawn
+* After meeting, will create project pages to list scope, lead editor(s), contributors, etc.
 
 ## 2024‐14‐08 Meeting
 
