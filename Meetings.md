@@ -1,3 +1,8 @@
+## 2024‐11‐09 Meeting
+### Agenda
+* Review community group name
+* Discuss scope of current projects
+
 ## 2024‐27‐08 Meeting
 ### Agenda
 * Review of topic ideas
