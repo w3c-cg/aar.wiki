@@ -2,6 +2,7 @@
 ### Agenda
 * Review community group name
 * Discuss scope of current projects
+* Help with site design and development
 
 ## 2024‐27‐08 Meeting
 ### Agenda
