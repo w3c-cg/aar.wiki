@@ -1,8 +1,10 @@
 ## 2024‐11‐09 Meeting
 ### Agenda
-* Review community group name
+* Preparing for publication
+  * Review community group name
+  * Help with site design and development
 * Discuss scope of [current resources](https://github.com/w3c-cg/aar/wiki/Current-Resource-Work)
-* Help with site design and development
+
 
 ## 2024‐27‐08 Meeting
 ### Agenda
