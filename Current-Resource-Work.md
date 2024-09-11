@@ -5,6 +5,7 @@ These are the resources that are currently being developed by the Advancing Acce
 Creating a single source of truth for accessible procurement by consolidating existing curated articles and resources while providing new content to fill gaps and help procurement professionals include accessibility in their processes.
 https://github.com/w3c-cg/aar/issues/4
 ### Audience
+TBD
 ### Editor(s)
 Chris O'Brien
 ### Contributors
@@ -15,6 +16,7 @@ TBD
 Building a resource to look at how to incorporate accessibility into the first instances that students learn about coding, often in middle school.
 https://github.com/w3c-cg/aar/issues/5
 ### Audience
+TBD
 ### Editor(s)
 Brian Elton
 ### Contributors
@@ -25,6 +27,7 @@ TBD
 Creating a resource that helps people navigate the WAI website.
 https://github.com/w3c-cg/aar/issues/6
 ### Audience
+TBD
 ### Editor(s)
 Kris Anne Kinney
 ### Contributors
