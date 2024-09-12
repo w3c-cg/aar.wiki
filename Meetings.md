@@ -22,7 +22,7 @@ What new resources would people want?
 1. playbooks like...
 > * https://adhoc.team/playbook-accessibility/
 > * https://accessibility.civicactions.com/playbook/
-1. Conference presentations?
+4. Conference presentations?
 
 What will get people involved?
 Capacity questions? Who has time? What are your strengths that you can bring to the group?
