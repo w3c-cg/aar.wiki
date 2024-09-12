@@ -5,6 +5,30 @@
   * Help with site design and development
 * Discuss scope of [current resources](https://github.com/w3c-cg/aar/wiki/Current-Resource-Work)
 
+### Minutes
+Attendees: Frankie, Len, Andrew, Laurie, Brian and Kris Anne
+* Name change - want to do that so we can get everything updated before we begin to publish resources.
+* Does anyone know designers who could help us design the Github page we are using to publish our resources?  We'd like it to look professional to show off all our good work.  
+
+* New Resources in Github.  
+Three in Github currently
+1. Procurement
+1. Resources for young coders
+1. WAI finding for the W3C website
+
+What new resources would people want?  
+1. accessible templates?
+1. how to guides?
+1. playbooks like...
+> * https://adhoc.team/playbook-accessibility/
+> * https://accessibility.civicactions.com/playbook/
+1. Conference presentations?
+
+What will get people involved?
+Capacity questions? Who has time? What are your strengths that you can bring to the group?
+Where can we brainstorm asynchronously? Not just the issues in Github, because some things could get lost in that long issue.  Can we use the wikis if we can figure out editing?  Maybe Slack? 
+Meetings for resources could happen in smaller groups, and then overall meetings could be to come together and get together about it. 
+
 
 ## 2024‐27‐08 Meeting
 ### Agenda
