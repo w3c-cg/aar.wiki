@@ -1,4 +1,4 @@
-## 2024-10-09 Meeting
+## 9 Oct 2024 Meeting
 ### Agenda
 * Welcome new members
 * Scope/Requirements documents
@@ -8,7 +8,7 @@
   * Process to iterate on requirements
 
 
-## 2024‐11‐09 Meeting
+## 11 Sept 2024 Meeting
 ### Agenda
 * Preparing for publication
   * Review community group name
