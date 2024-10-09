@@ -1,3 +1,13 @@
+## 2024-10-09 Meeting
+### Agenda
+* Welcome new members
+* Scope/Requirements documents
+  * Where to host requirements
+    * GitHub issue? Wiki? Markdown page?
+  * What to include in docs?
+  * Process to iterate on requirements
+
+
 ## 2024‐11‐09 Meeting
 ### Agenda
 * Preparing for publication
