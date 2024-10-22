@@ -2,7 +2,7 @@
 ### Agenda
 * Welcome New Members
 * Review scope docs for two resources
-  1. [Teaching Accessibility to Young Coders](https://w3c-cg.github.io/aar/resources/teaching_accessibility_to_young_coders/scope))
+  1. [Teaching Accessibility to Young Coders](https://w3c-cg.github.io/aar/resources/teaching_accessibility_to_young_coders/scope)
   1. [Navigating the WAI Website](https://w3c-cg.github.io/aar/resources/navigating_WAI/scope)
 
 ## 9 Oct 2024 Meeting
