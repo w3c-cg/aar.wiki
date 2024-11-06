@@ -1,3 +1,8 @@
+## 6 Nov 2024
+### Agenda
+* New members?
+* Discuss Navigating the WAI Website resource
+
 ## 22 Oct 2024 Meeting
 ### Agenda
 * Welcome New Members
