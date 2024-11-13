@@ -1,3 +1,10 @@
+## 19 Nov 2024
+### Agenda
+* Working session for "Navigating the WAI Website"
+  * Spreadsheet of resources
+  * Discuss survey to solicit pain points of navigating WAI
+  * How to distribute survey
+
 ## 6 Nov 2024
 ### Agenda
 * New members?
