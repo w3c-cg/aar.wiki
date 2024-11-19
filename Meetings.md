@@ -5,6 +5,24 @@
   * Discuss survey to solicit pain points of navigating WAI
   * How to distribute survey
 
+### Minutes
+* One of the first activities is to survey community to get more concrete evidence of issues people have with finding information on WAI
+* Also look at how to express the WAI contents in a way that works for more people, as we don't have the ability to change the information architecture of the WAI site
+  * needs different ways to show the mappings of content
+* how are we going to define the resources (skill level, type of resource, for example)?
+* Anya noted curricula pages - could be good example of how to arrange pages/map pages
+* Kris Anne is going to create a Google doc to create survey questions for group to contribute
+* need to figure out the best survey platform to use
+* need to figure out how to send out the survey to reach a wide audience
+  * should we consult with WAI staff about content/context of survey?
+* Anya suggested that the underlying structure of the resource is based on WCAG success criteria, so that when referencing a resource, there would be a natural mapping to other related resources
+* Suggestion made that we start the survey on a smaller group of people to help the initial direction, then go wider for more input
+
+Next Steps
+* Contribute survey question ideas to [Google doc](https://docs.google.com/document/d/17gFVQs_U_7A8Hf6fKS0c75dVo2gr6_JWfUNs9SsQXB0/edit?usp=sharing)
+  * Will need to request access
+
+
 ## 6 Nov 2024
 ### Agenda
 * New members?
