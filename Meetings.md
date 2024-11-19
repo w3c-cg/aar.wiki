@@ -11,7 +11,7 @@
   * needs different ways to show the mappings of content
 * how are we going to define the resources (skill level, type of resource, for example)?
 * Anya noted curricula pages - could be good example of how to arrange pages/map pages
-* Kris Anne is going to create a Google doc to create survey questions for group to contribute
+* Kris Anne has created a Google doc to create survey questions for group to contribute
 * need to figure out the best survey platform to use
 * need to figure out how to send out the survey to reach a wide audience
   * should we consult with WAI staff about content/context of survey?
