@@ -17,6 +17,7 @@
   * should we consult with WAI staff about content/context of survey?
 * Anya suggested that the underlying structure of the resource is based on WCAG success criteria, so that when referencing a resource, there would be a natural mapping to other related resources
 * Suggestion made that we start the survey on a smaller group of people to help the initial direction, then go wider for more input
+* Suggestion made to look at some of the surveys that the COGA task force has done to get info about content preferences of neurodivergent people
 
 Next Steps
 * Contribute survey question ideas to [Google doc](https://docs.google.com/document/d/17gFVQs_U_7A8Hf6fKS0c75dVo2gr6_JWfUNs9SsQXB0/edit?usp=sharing)
