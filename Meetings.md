@@ -1,3 +1,11 @@
+## 14 Jan 2025
+### Agenda
+* Current state of resource projects
+  * Navigating the WAI Website
+  * Teaching Accessibility to Young Coders
+  * Accessible Procurement
+* Open discussions, ideas for 2025
+
 ## 19 Nov 2024
 ### Agenda
 * Working session for "Navigating the WAI Website"
