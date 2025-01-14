@@ -9,6 +9,8 @@ For meetings prior to 2025, see the [Meeting Archive](https://github.com/w3c-cg/
 * Open discussions, ideas for 2025
 
 ### Meeting notes
+* Attendees
+  * Brian Elton, Kris Anne Kinney, Anya Sims, Sarah Lewthwaite, Judith Hellerstein, Sharron Rush, John Kirkwood, Chris O'Brien, Sylvie Duchateau, Laurie Reynolds
 * Intros
   * Sarah L let us know about a free [symposium](https://www.eventbrite.co.uk/e/southampton-international-symposium-on-teaching-accessibility-tickets-1119662754439?utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=listing&utm-source=cp&aff=ebdsshcopyurl)
 * Resource updates
