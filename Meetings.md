@@ -23,5 +23,9 @@ For meetings prior to 2025, see the [Meeting Archive](https://github.com/w3c-cg/
     * Sarah because of the AI possibilities, we need to consider meta data, etc.
     * Laurie noted that we had left off in 2024 talking about a community survey and whether we are going to proceed with that
       * Kris Anne suggested that the intent of the survey may change, away from whether people have issues navigating WAI but perhaps more directed at how to make it easier to navigate
+  * Teaching accessibility to young coders
+    * notes coming
+  * Accessible procurement
+    * notes coming
 
 
