@@ -3,9 +3,9 @@ For meetings prior to 2025, see the [Meeting Archive](https://github.com/w3c-cg/
 ## 26 Feb 2025
 ### Agenda
 * Navigating WAI
-  * Setting clear direction for survey process
+  * Setting clear direction for survey process (45 mins)
 * TAtYC
-  * research code learning tools
+  * research code learning tools (15 mins)
 
 ## 29 Jan 2025
 **Cancelled**
