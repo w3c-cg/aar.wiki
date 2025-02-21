@@ -7,12 +7,9 @@ For meetings prior to 2025, see the [Meeting Archive](https://github.com/w3c-cg/
 * TAtYC
   * research code learning tools
 
-## 19 Jan 2025
+## 29 Jan 2025
 ### Agenda
-* Navigating WAI
-  * gather anecdotal evidence to support need for resource
-* TAtYC
-  * research code learning tools
+Cancelled
 
 ## 14 Jan 2025
 ### Agenda
