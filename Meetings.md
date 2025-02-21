@@ -8,8 +8,7 @@ For meetings prior to 2025, see the [Meeting Archive](https://github.com/w3c-cg/
   * research code learning tools
 
 ## 29 Jan 2025
-### Agenda
-Cancelled
+**Cancelled**
 
 ## 14 Jan 2025
 ### Agenda
