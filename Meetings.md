@@ -5,7 +5,9 @@ For meetings prior to 2025, see the [Meeting Archive](https://github.com/w3c-cg/
 * Navigating WAI
   * Setting clear direction for survey process (45 mins)
 * TAtYC
-  * research code learning tools (15 mins)
+  * research code learning tools (10 mins)
+* Procurement
+  * updated scope document (5 mins)
 
 ## 29 Jan 2025
 **Cancelled**
