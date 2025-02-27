@@ -25,8 +25,13 @@ For meetings prior to 2025, see the [Meeting Archive](https://github.com/w3c-cg/
 * Laurie: I can go back in the a11y slack and find conversations about WAI to see if there is any evidence there
 * Every is encouraged to add informal question ideas and ideas on where to search for WAI conversations (such as slack or LinkedIn)
 
-  
-
+* Teaching Accessibility to Young Coders  
+   * CSUN presentation coming up. 
+   * Devon Persing blog about [Accessibility Literacy](https://devonpersing.netlify.app/posts/using-accessibility-literacy-to-counter-accessibility-ignorance/)
+   * Using Scratch as the first info tool.  Do people have children or know if tools being used for students around 10-13 years of age? 
+   * Laurie: Do you think an empathy lab together might work?  Putting together a kit of tools that teachers can use for their students? 
+  * Brian: many times the teachers don't have the knowledge to teach this information.  How do we convey it?  How can we teach teachers so they can convey that to that age group.  What might be the next step after that.   Activities outlined on the scratch pad that I have.  
+  * Question for the group- do you have students or know of educators that are learning code?  What are they using?  Does anyone know of beginner resources for coders. 
 
 
 ## 29 Jan 2025
