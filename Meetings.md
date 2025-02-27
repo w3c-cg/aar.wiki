@@ -10,10 +10,9 @@ For meetings prior to 2025, see the [Meeting Archive](https://github.com/w3c-cg/
   * updated scope document (5 mins)
 
 ### Meeting notes
-* Finding Resources on the WAI website scratch pad
-  * https://docs.google.com/document/d/11gH7a3Q819ELFhZ4K0hoiBqHO1tvrTPpRNgWcAL2S7Q/edit?tab=t.0#heading=h.99esmph2nv04
-* Finding Resources on the WAI website survey questions
-  * https://docs.google.com/document/d/17gFVQs_U_7A8Hf6fKS0c75dVo2gr6_JWfUNs9SsQXB0/edit?tab=t.0
+* Finding Resources on the WAI website 
+  * [scratch pad/planning](https://docs.google.com/document/d/11gH7a3Q819ELFhZ4K0hoiBqHO1tvrTPpRNgWcAL2S7Q/edit?tab=t.0#heading=h.99esmph2nv04)
+  * [survey questions](https://docs.google.com/document/d/17gFVQs_U_7A8Hf6fKS0c75dVo2gr6_JWfUNs9SsQXB0/edit?tab=t.0)
 
 ## 29 Jan 2025
 **Cancelled**
