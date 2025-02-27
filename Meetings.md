@@ -33,6 +33,7 @@ For meetings prior to 2025, see the [Meeting Archive](https://github.com/w3c-cg/
   * Brian: many times the teachers don't have the knowledge to teach this information.  How do we convey it?  How can we teach teachers so they can convey that to that age group.  What might be the next step after that.   Activities outlined on the scratch pad that I have.  
   * Question for the group- do you have students or know of educators that are learning code?  What are they using?  Does anyone know of beginner resources for coders. 
 
+* If anyone will be at CSUN connect with Brian and Len they will both be there!
 
 ## 29 Jan 2025
 **Cancelled**
