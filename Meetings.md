@@ -13,6 +13,9 @@ For meetings prior to 2025, see the [Meeting Archive](https://github.com/w3c-cg/
 * Finding Resources on the WAI website 
   * [scratch pad/planning](https://docs.google.com/document/d/11gH7a3Q819ELFhZ4K0hoiBqHO1tvrTPpRNgWcAL2S7Q/edit?tab=t.0#heading=h.99esmph2nv04)
   * [survey questions](https://docs.google.com/document/d/17gFVQs_U_7A8Hf6fKS0c75dVo2gr6_JWfUNs9SsQXB0/edit?tab=t.0)
+* after jumping straight to the idea of a wide survey on issues with navigating WAI, we thought it would be good to pull back a bit
+* we are looking for people to informally poll colleagues/a11y friends/random conference attendees about what they think about the WAI website
+  * looking for anecdotal evidence that we need to pursue a deep dive into what the issues are. Something to present to WAI staff to make a case for the need for this resource
 
 ## 29 Jan 2025
 **Cancelled**
