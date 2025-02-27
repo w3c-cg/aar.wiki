@@ -16,6 +16,18 @@ For meetings prior to 2025, see the [Meeting Archive](https://github.com/w3c-cg/
 * after jumping straight to the idea of a wide survey on issues with navigating WAI, we thought it would be good to pull back a bit
 * we are looking for people to informally poll colleagues/a11y friends/random conference attendees about what they think about the WAI website
   * looking for anecdotal evidence that we need to pursue a deep dive into what the issues are. Something to present to WAI staff to make a case for the need for this resource
+  * Laurie: I suggest we still have a formalized set of (non-leading) questions that we can use
+    * Kris Anne had started, but we are looking for more ideas or edits on what is there
+  * Laurie: I think we should start with asking about what resources they use and see if WAI is mentioned.
+    * This could lead to asking why WAI is mentioned (or not mentioned) and we could also get insight into other resources that people like to use
+  * Brian: it would be great to have a slew of questions written down that can be asked but with the aim of keeping things conversational
+* Len: we did a deep dive survey inside of CVS about what resources they use and WAI was not mentioned. Offered us the data from that survey
+* Laurie: I can go back in the a11y slack and find conversations about WAI to see if there is any evidence there
+* Every is encouraged to add informal question ideas and ideas on where to search for WAI conversations (such as slack or LinkedIn)
+
+  
+
+
 
 ## 29 Jan 2025
 **Cancelled**
